@@ -1,1 +1,5 @@
-Welcome to the Stacys-Malibu wiki!
+Integrantes:
+
+* Denisse Baldivieso Pacheco
+* Llubitza Linares Tababary
+* Ian Terceros
