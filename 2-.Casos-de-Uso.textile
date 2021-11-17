@@ -1,2 +1,4 @@
-* Introducción 
-* Casos de Uso
+# Introducción 
+> Los casos de uso nos ayudan con las actividades o acciones donde alguien lo va a realizar mediante un cierto proceso. Los siguientes casos de uso describen una aplicación donde se verán los exámenes que son impartidos por el Ministerio de Educación, Deportes y Cultura.
+En esta parte se encuentran los casos de uso para los 3 tipos de usuario que se tiene, el usuario administrador, usuario maestro y el usuario estudiante.
+# Casos de Uso
