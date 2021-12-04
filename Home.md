@@ -8,4 +8,6 @@ Donde encontraras:
 3. MockUps
 4. Arquitectura de Software
 5. Scrum
+6. Diseño Relacional de Base de Datos
+7. Manejo de REST
 
